@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Bellota+Text:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+@theme {
+  --color-primary-1: #06060A;
+  --color-primary-2: #EE596B;
+
+  --color-white: #F2F2F4;
+  --color-light-grey: #9B9BA3;
+  --color-dark-grey: #111116;
+
+  --font-heading: "Bellota Text", sans-serif;
+  --font-body: "Outfit", sans-serif;
+
+
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+
+body {
+  background-color: var(--color-primary-1);
+}
+
+
+button, a {
+  font-family: inherit;
+}
+
+
+.test-padding {
+  padding: 50px !important;
+}
